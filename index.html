@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-world="ocean">
+<html lang="en" data-world="skyfall">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Waves Discord</title>
 <meta name="claude:search" content="Landing page for Waves, a Discord community server. A night-sea hero with an animated wave wordmark, falling stars and moving water, then sections on what is inside the server and the community rules. A switch flips the whole page between an ocean theme and a Skyfall ember theme. Also called a Discord server website or community landing page.">
-<meta name="description" content="Waves: ek Discord community. Aao, lehron ke saath bahein.">
-<meta name="theme-color" content="#031525">
+<meta name="description" content="Waves: a Discord community. Come, drift with the waves.">
+<meta name="theme-color" content="#0b0608">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Hanken+Grotesk:wght@400;500;600&family=Syne:wght@600;800&display=swap" rel="stylesheet">
@@ -93,16 +93,12 @@ h2{text-wrap:balance}
       Waves
     </a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#andar">Andar kya hai</a>
-      <a href="#usool">Usool</a>
+      <a href="#andar">What's inside</a>
+      <a href="#usool">Rules</a>
       <a href="#join">Join</a>
     </nav>
     <div class="nav-right">
-      <button type="button" class="music" id="music" aria-pressed="false" aria-label="Samandar ki awaaz chalao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
-      <div class="world" role="group" aria-label="Page ka mood">
-        <button type="button" data-set-world="ocean" aria-pressed="true">Samandar</button>
-        <button type="button" data-set-world="skyfall" aria-pressed="false">Skyfall</button>
-      </div>
+      <button type="button" class="music" id="music" aria-pressed="false" aria-label="Play sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
       <a class="btn btn-primary" data-join href="#join">Join</a>
     </div>
   </div>
@@ -145,12 +141,12 @@ h2{text-wrap:balance}
   <div class="wrap hero-in">
     <p class="eyebrow mono"><span class="dot"></span><span id="eyebrowText">Discord community</span></p>
     <h1 class="mark" aria-label="waves"><span class="o" aria-hidden="true">waves</span><span class="f f1" aria-hidden="true">waves</span><span class="f f2" aria-hidden="true">waves</span></h1>
-    <p class="line" id="worldLine">lehron ki tarah, baatein bahti rahein.</p>
-    <p class="lede">Waves ek Discord server hai jahan log milte hain, baat karte hain aur waqt saath bitate hain. Koi jaldi nahi, bas bahte raho.</p>
-    <div class="stat" id="stat"><div><b id="onlineVal">0</b><span class="mono">online abhi</span></div><div><b id="membersVal">0</b><span class="mono">members</span></div></div>
+    <p class="line" id="worldLine">when the sky falls, we stand together.</p>
+    <p class="lede">Waves is a Discord server where people meet, talk and spend time together. No rush, just drift along.</p>
+    <div class="stat" id="stat"><div><b id="onlineVal">0</b><span class="mono">online now</span></div><div><b id="membersVal">0</b><span class="mono">members</span></div></div>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" data-join href="#join">Waves join karo</a>
-      <a class="btn btn-ghost btn-lg" href="#andar">Andar dekho</a>
+      <a class="btn btn-primary btn-lg" data-join href="#join">Join Waves</a>
+      <a class="btn btn-ghost btn-lg" href="#andar">See inside</a>
     </div>
   </div>
   <div class="sea" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
@@ -180,26 +176,78 @@ h2{text-wrap:balance}
 <div class="lower">
 <section class="sect wrap" id="andar" style="padding-bottom:clamp(56px,8vw,96px)">
   <div class="sect-head">
-    <div><span class="mono kicker">Andar kya hai</span><h2 class="h2">ek server,<br><em>kai kinare.</em></h2></div>
-    <p class="sect-note">Har mood ke liye ek jagah. Kisi card par tap karo aur seedha wahin pahuncho.</p>
+    <div><span class="mono kicker">What's inside</span><h2 class="h2">one server,<br><em>many shores.</em></h2></div>
+    <p class="sect-note">A place for every mood. Tap a card to jump straight in.</p>
   </div>
   <div class="cards">
     <a class="card" data-ch="chat" href="#join">
       <span class="mono no">01</span>
-      <div><h3>Baatein</h3><p>Chat channels jahan din bhar kuch na kuch bahta rehta hai.</p><span class="mono go">Chat kholo →</span></div>
+      <div><h3>Chat</h3><p>Text channels where something is always drifting by.</p><span class="mono go">Open chat →</span></div>
     </a>
     <a class="card" data-ch="voice" href="#join">
       <span class="mono no">02</span>
-      <div><h3>Voice</h3><p>Awaaz mein milo. Hangout, gaming ya bas yunhi lambi baatein.</p><span class="mono go">Voice mein aao →</span></div>
+      <div><h3>Voice</h3><p>Meet in voice. Hang out, game, or just talk for hours.</p><span class="mono go">Join voice →</span></div>
     </a>
     <a class="card" data-ch="events" href="#join">
       <span class="mono no">03</span>
-      <div><h3>Events</h3><p>Community events aur meetups jab bhi plan hon. Updates yahin milte hain.</p><span class="mono go">Events dekho →</span></div>
+      <div><h3>Events</h3><p>Community events and meetups whenever they are planned. Updates land here.</p><span class="mono go">See events →</span></div>
     </a>
     <a class="card" data-ch="games" href="#join">
       <span class="mono no">04</span>
-      <div><h3>Games aur giveaways</h3><p>Saath khelo, saath jeeto. Naye drops ki khabar sabse pehle.</p><span class="mono go">Khelne chalo →</span></div>
+      <div><h3>Games and giveaways</h3><p>Play together, win together. Hear about new drops first.</p><span class="mono go">Let's play →</span></div>
     </a>
+  </div>
+</section>
+
+<style>
+.people{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px 64px;align-items:center}
+.people .txt p{color:var(--mist);margin-top:18px;max-width:40ch}
+.pcard{position:relative;border-radius:22px;padding:3px;background:linear-gradient(160deg,var(--accent),var(--accent-2) 55%,transparent);box-shadow:0 40px 80px -30px #000,0 0 80px -30px var(--accent);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pcard:hover{transform:translateY(-6px) rotate(-.6deg)}
+.pin{position:relative;overflow:hidden;border-radius:19px;background:linear-gradient(180deg,#0e1a27,#070d15);background:color-mix(in srgb,var(--abyss) 92%,var(--accent))}
+.pbanner{position:relative;height:140px;overflow:hidden;background:linear-gradient(120deg,var(--accent-2),var(--accent))}
+.pbanner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.pbanner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 40%,rgba(0,0,0,.35))}
+.pbanner i{position:absolute;z-index:1;left:0;bottom:-1px;width:calc(100% + 400px);height:26%;--w:400px;background:rgba(0,0,0,.35);-webkit-mask-image:var(--wave);mask-image:var(--wave);-webkit-mask-size:400px 100%;mask-size:400px 100%;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x;animation:slide 9s linear infinite}
+.pbanner i+i{height:14%;background:var(--accent);opacity:.7;animation-duration:6s;animation-direction:reverse}
+.pav{position:absolute;z-index:2;left:20px;top:94px;overflow:hidden;display:grid;place-items:center;width:92px;aspect-ratio:1;border-radius:50%;border:6px solid color-mix(in srgb,var(--abyss) 92%,var(--accent));background:linear-gradient(135deg,var(--accent),var(--accent-2));color:var(--on-accent);font:800 2.4rem var(--font-display)}
+.pbadges{z-index:2;position:absolute;right:16px;top:14px;display:flex;gap:8px}
+.pbadge{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font:600 .76rem var(--font-body)}
+.pbadge svg{width:14px;height:14px;color:#ffd36b}
+.pav img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.pbody{padding:58px 20px 20px}
+.pname{font-family:var(--font-display);font-weight:800;font-size:1.7rem;letter-spacing:-.03em;line-height:1}
+.pname small{display:inline-block;margin-left:8px;vertical-align:middle;font:500 .68rem var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--on-accent);background:var(--accent);border-radius:6px;padding:3px 7px}
+.psub{color:var(--mist);font-size:.92rem;margin-top:6px}
+.pbox{margin-top:16px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.pbox h4{margin:0 0 6px;font:500 .68rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+.pbox p{font-size:.95rem;line-height:1.5}
+.proles{display:flex;flex-wrap:wrap;gap:8px}
+.proles span{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px;border-radius:8px;background:rgba(255,255,255,.06);font-size:.84rem}
+.proles span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.proles span:nth-child(2)::before{background:var(--accent-2)}
+.pbtn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;width:100%;min-height:48px;border-radius:12px;background:var(--accent);color:var(--on-accent);font:600 .98rem var(--font-body);transition:filter .2s}
+.pbtn:hover{filter:brightness(1.1)}
+@media (max-width:860px){.people{grid-template-columns:minmax(0,1fr)}.pcard{max-width:440px}}
+</style>
+<section class="sect wrap" id="people" style="padding-top:0;padding-bottom:clamp(56px,8vw,96px)">
+  <div class="people">
+    <div class="txt"><span class="mono kicker">The captain</span><h2 class="h2">meet the one<br><em>steering the waves.</em></h2><p>Every server needs someone who keeps the tide calm. Come say hi.</p></div>
+    <div class="pcard">
+      <div class="pin">
+        <div class="pbanner"><img src="banner.jpg" alt="" onerror="this.remove()"><i></i><i></i>
+          <div class="pbadges"><span class="pbadge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>Server Owner</span></div>
+        </div>
+        <div class="pav">A<img src="avatar.jpg" alt="Aditya, owner of Waves" onerror="this.remove()"></div>
+        <div class="pbody">
+          <div class="pname">Aditya<small>Owner</small></div>
+          <div class="psub">Founder of Waves</div>
+          <div class="pbox"><h4>About me</h4><p>Building a calm corner of Discord where conversations drift like waves.</p></div>
+          <div class="pbox"><h4>Roles</h4><div class="proles"><span>Owner</span><span>Waves</span></div></div>
+          <a class="pbtn" data-join href="#join">Message in Waves</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -215,13 +263,13 @@ h2{text-wrap:balance}
 </style>
 <section class="sect wrap" id="usool" style="padding-top:clamp(40px,6vw,72px)">
   <div class="sect-head">
-    <div><span class="mono kicker">Lehron ke usool</span><h2 class="h2">chaar baatein,<br><em>sab yaad rakhein.</em></h2></div>
+    <div><span class="mono kicker">The rules of the sea</span><h2 class="h2">four things,<br><em>always remember.</em></h2></div>
   </div>
   <div class="rules">
-    <div class="rule"><span class="n">01</span><h3>Izzat sabse pehle</h3><p>Har insaan ki baat aur feelings ki respect karo. Bhed-bhaav ke liye yahan jagah nahi.</p></div>
-    <div class="rule"><span class="n">02</span><h3>Spam nahi</h3><p>Spam, gaali-galoch aur bina wajah ke promotion nahi chalega.</p></div>
-    <div class="rule"><span class="n">03</span><h3>Pehle suno</h3><p>Koi apni baat rakhe to pehle dhyaan se suno. Salah tab do jab saamne wala maange.</p></div>
-    <div class="rule"><span class="n">04</span><h3>Privacy ka khayal</h3><p>Yahan share hui baatein yahin rehti hain. Bina pooche screenshot ya forward nahi.</p></div>
+    <div class="rule"><span class="n">01</span><h3>Respect comes first</h3><p>Respect every person and their feelings. There is no room for discrimination here.</p></div>
+    <div class="rule"><span class="n">02</span><h3>No spam</h3><p>Spam, abuse and unasked promotion are not allowed.</p></div>
+    <div class="rule"><span class="n">03</span><h3>Listen first</h3><p>When someone speaks, listen properly. Give advice when they ask for it.</p></div>
+    <div class="rule"><span class="n">04</span><h3>Respect privacy</h3><p>What is shared here stays here. No screenshots or forwarding without asking.</p></div>
   </div>
 </section>
 
@@ -239,10 +287,10 @@ h2{text-wrap:balance}
 </style>
 <section class="sect wrap" id="join" style="padding-top:clamp(40px,6vw,72px)">
   <div class="join-card">
-    <div><h2>aao, lehron mein shamil ho jao.</h2><p>Ek click aur Discord khulega. Rules padho, apna intro do, aur bahte raho.</p></div>
+    <div><h2>come, join the waves.</h2><p>One click and Discord opens. Read the rules, say hello, and drift along.</p></div>
     <div class="join-actions">
-      <a class="btn btn-dark btn-lg" data-join href="#join">Waves join karo</a>
-      <button class="btn btn-line btn-lg" type="button" id="copyInvite">Invite copy karo</button>
+      <a class="btn btn-dark btn-lg" data-join href="#join">Join Waves</a>
+      <button class="btn btn-line btn-lg" type="button" id="copyInvite">Copy invite</button>
     </div>
   </div>
 </section>
@@ -286,7 +334,7 @@ h2{text-wrap:balance}
   }
 
   /* ---------- Links ---------- */
-  var noInvite = 'Invite link abhi set nahi hua. Server owner se maango.';
+  var noInvite = 'The invite link is not set yet. Ask the server owner.';
   document.querySelectorAll('[data-join]').forEach(function (a) {
     if (CONFIG.INVITE_URL) { a.href = CONFIG.INVITE_URL; a.target = '_blank'; a.rel = 'noopener'; }
     else { a.addEventListener('click', function () { if (a.getAttribute('href') === '#join') toast(noInvite); }); }
@@ -298,7 +346,7 @@ h2{text-wrap:balance}
   });
   $('copyInvite').addEventListener('click', function () {
     if (!CONFIG.INVITE_URL) { toast(noInvite); return; }
-    var ok = function () { toast('Invite copy ho gaya: ' + CONFIG.INVITE_URL); };
+    var ok = function () { toast('Invite copied: ' + CONFIG.INVITE_URL); };
     var no = function () { toast('Invite: ' + CONFIG.INVITE_URL); };
     try { navigator.clipboard.writeText(CONFIG.INVITE_URL).then(ok, no); } catch (e) { no(); }
   });
@@ -399,7 +447,7 @@ h2{text-wrap:balance}
   })();
 
 
-  /* ---------- Music: Web Audio se bani lehron ki awaaz (koi file nahi) ---------- */
+  /* ---------- Music: ocean sound made with Web Audio (no file) ---------- */
   var mus = (function () {
     var AC = window.AudioContext || window.webkitAudioContext, btn = $('music');
     if (!AC) { btn.style.display = 'none'; return { set: function () {} }; }
@@ -431,38 +479,20 @@ h2{text-wrap:balance}
     }
     function setOn(v) {
       on = v; btn.setAttribute('aria-pressed', String(v));
-      btn.setAttribute('aria-label', v ? 'Awaaz band karo' : 'Samandar ki awaaz chalao');
+      btn.setAttribute('aria-label', v ? 'Turn sound off' : 'Play sound');
       if (!ctx) build();
       if (ctx.resume) ctx.resume();
       master.gain.setTargetAtTime(v ? .5 : 0, ctx.currentTime, .6);
       if (!v) setTimeout(function () { if (!on && ctx.suspend) ctx.suspend(); }, 2500);
     }
-    btn.addEventListener('click', function () { setOn(!on); if (on) toast('Awaaz chalu. Dobara dabao to band.'); });
+    btn.addEventListener('click', function () { setOn(!on); if (on) toast('Sound on. Tap again to turn it off.'); });
     return { set: function (w) { world = w; apply(); } };
   })();
 
-  /* ---------- World switch: Samandar / Skyfall ---------- */
-  var lines = { ocean: 'lehron ki tarah, baatein bahti rahein.', skyfall: 'jab aasman gire, hum saath rahein.' };
-  var colors = { ocean: '#031525', skyfall: '#0b0608' };
-  function setWorld(wd, save) {
-    if (!lines[wd]) wd = 'ocean';
-    root.setAttribute('data-world', wd);
-    document.querySelectorAll('[data-set-world]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-set-world') === wd));
-    });
-    $('worldLine').textContent = lines[wd];
-    var tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute('content', colors[wd]);
-    sky.set(wd); mus.set(wd);
-    if (save) { try { localStorage.setItem('waves_world', wd); } catch (e) {} }
-  }
-  document.querySelectorAll('[data-set-world]').forEach(function (b) {
-    b.addEventListener('click', function () { setWorld(b.getAttribute('data-set-world'), true); });
-  });
-  var saved = 'ocean';
-  try { saved = localStorage.getItem('waves_world') || 'ocean'; } catch (e) {}
-  if (saved !== 'ocean') setWorld(saved, false);
+  /* ---------- Skyfall only ---------- */
+  sky.set('skyfall'); mus.set('skyfall');
 
-  /* ---------- Hero par tap karo, lehar uthegi ---------- */
+  /* ---------- Tap the hero to raise a ripple ---------- */
   $('hero').addEventListener('pointerdown', function (e) {
     if (e.target.closest('a,button')) return;
     var r = this.getBoundingClientRect(), s = document.createElement('span');
