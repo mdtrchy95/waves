@@ -62,6 +62,7 @@ h2{text-wrap:balance}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap;padding-block:10px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.5rem;letter-spacing:-.03em}
 .logo svg{width:30px;height:30px;color:var(--accent)}
+.logo img.sicon{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--accent),0 0 18px -2px var(--accent)}
 .nav-links{display:flex;gap:28px;font-size:.95rem;color:var(--mist)}
 .nav-links a{padding:10px 0}
 .nav-links a:hover{color:var(--foam)}
@@ -320,7 +321,12 @@ h2{text-wrap:balance}
   var CONFIG = {
     INVITE_URL: 'https://discord.gg/waves',
     INVITE_CODE: 'waves', // live member aur online count isi se aata hai
-    CHANNELS: { chat: '', voice: '', events: '', games: '' } // channel ka link. Khaali = invite khulega.
+    CHANNELS: {
+      chat:   'https://discord.com/channels/1554679646455468092/1574358442800586773',
+      voice:  'https://discord.com/channels/1554679646455468092/1570338151107657748',
+      events: 'https://discord.com/channels/1554679646455468092/1570338125706698825',
+      games:  'https://discord.com/channels/1554679646455468092/1570338128269541439' // giveaway channel
+    } // channel ka link. Khaali = invite khulega.
   };
 
   var root = document.documentElement;
@@ -359,6 +365,18 @@ h2{text-wrap:balance}
       fetch('https://discord.com/api/v10/invites/' + encodeURIComponent(CONFIG.INVITE_CODE) + '?with_counts=true')
         .then(function (r) { if (!r.ok) throw new Error('status'); return r.json(); })
         .then(function (d) {
+          if (d.guild && d.guild.id && d.guild.icon) {
+            var ext = String(d.guild.icon).indexOf('a_') === 0 ? 'gif' : 'png';
+            var iu = 'https://cdn.discordapp.com/icons/' + d.guild.id + '/' + d.guild.icon + '.' + ext + '?size=128';
+            document.querySelectorAll('.logo').forEach(function (l) {
+              var im = new Image(); im.className = 'sicon'; im.alt = ''; im.width = 36; im.height = 36;
+              im.onload = function () { var sv = l.querySelector('svg'); if (sv) sv.replaceWith(im); };
+              im.src = iu;
+            });
+            var fv = document.querySelector('link[rel="icon"]');
+            if (!fv) { fv = document.createElement('link'); fv.rel = 'icon'; document.head.appendChild(fv); }
+            fv.href = iu;
+          }
           if (typeof d.approximate_member_count === 'number' && typeof d.approximate_presence_count === 'number') {
             $('membersVal').textContent = fmt(d.approximate_member_count);
             $('onlineVal').textContent = fmt(d.approximate_presence_count);
